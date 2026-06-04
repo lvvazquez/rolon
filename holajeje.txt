@@ -1,0 +1,48 @@
+
+
+
+
+# Cómo ejecutar el proyecto
+
+## 1. Crear una carpeta
+
+Ejemplo:
+
+```python
+SistemaTrayectorias
+```
+
+---
+
+## 2. Crear todos los archivos
+
+* database.py
+* alumnos.py
+* materias.py
+* profesores.py
+* historial.py
+* trayectorias.py
+* main.py
+
+---
+
+## 3. Ejecutar el programa
+
+Abrir terminal y ejecutar:
+
+```python
+python main.py
+```
+
+---
+
+# Resultado esperado
+
+El sistema:
+
+* creará la base de datos,
+* registrará alumnos,
+* guardará materias,
+* almacenará historial académico,
+* analizará trayectorias pedagógicas,
+* y generará recomendaciones automáticas.
